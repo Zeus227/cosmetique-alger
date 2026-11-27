@@ -1,0 +1,11 @@
+# Secrets et fichiers locaux — ne JAMAIS les envoyer sur GitHub
+public/config.php
+database/seed_users.sql
+.env
+*.log
+
+# Divers
+.DS_Store
+Thumbs.db
+node_modules/
+*.zip
